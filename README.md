@@ -1,2 +1,2 @@
-# godot-engine-jogo
+# godot-engine-jogo (EM ANDAMENTO)
 Um joguinho usando Godot Engine
